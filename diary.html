@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./assets/slider 1.jpg" rel="icon">
+    <title>Daily Diary - Strong Youth, Strong Nation</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Fira+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <link href="app.css" rel="stylesheet">
+    <style>
+        .typewriter-sheet {
+            background-color: #fcf7ea;
+            background-image: linear-gradient(to bottom, transparent 95%, rgba(168, 146, 108, 0.22) 96%);
+            background-size: 100% 2rem;
+            border: 1px solid #dfd3b8;
+            border-radius: 10px;
+            padding: 1.75rem;
+            box-shadow: 0 6px 20px rgba(45, 34, 15, 0.08);
+            font-family: 'Courier Prime', 'Courier New', monospace;
+        }
+        .typewriter-input {
+            background: rgba(255, 255, 255, 0.65);
+            border: 1px dashed #b9a88a;
+            font-family: 'Courier Prime', 'Courier New', monospace;
+            color: #2b2418;
+        }
+        .typewriter-input:focus {
+            background: #fffdf7;
+            border-color: var(--sysn-dark);
+            box-shadow: none;
+        }
+    </style>
+</head>
+<body>
+    <nav class="sysn-navbar">
+        <div class="sysn-nav-inner">
+            <a href="index.html" class="sysn-brand">Strong Youth<br>Strong Nation</a>
+            <button class="sysn-nav-toggle" id="navToggleBtn" aria-label="Toggle navigation">&#9776;</button>
+            <ul class="sysn-nav-links" id="navLinks">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="index.html#about-us">ABOUT US</a></li>
+                <li><a href="articles.html">ARTICLES</a></li>
+                <li><a href="doctors.html">DOCTORS</a></li>
+                <li><a href="mood.html">MOOD</a></li>
+                <li><a href="calm.html">CALM CORNER</a></li>
+                <li><a href="coloring.html">COLORING</a></li>
+                <li><a href="diary.html" class="active">DIARY</a></li>
+                <li><a href="community.html">COMMUNITY</a></li>
+                <li><a href="build-together.html">BUILD TOGETHER</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-banner">
+        <h1>Daily <span>Diary</span></h1>
+        <p>A quiet vintage typewriter space to write your daily thoughts. Saved privately in your browser.</p>
+    </header>
+
+    <main class="page-container" style="max-width: 860px;">
+        <section class="typewriter-sheet" style="margin-bottom: 2rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                <span style="font-weight: 700; color: #2b2418; letter-spacing: 0.5px;">DEAR DIARY,</span>
+                <span id="diaryAutoDate" style="color: #6e624d; font-size: 0.92rem;"></span>
+            </div>
+
+            <div style="margin-bottom: 0.85rem;">
+                <label for="diaryTitle" style="font-weight: 700; color: #2b2418; display: block; margin-bottom: 0.3rem;">Entry Title</label>
+                <input type="text" id="diaryTitle" class="form-control typewriter-input" placeholder="Give today's page a title...">
+            </div>
+
+            <div style="margin-bottom: 1rem;">
+                <label for="diaryBody" style="font-weight: 700; color: #2b2418; display: block; margin-bottom: 0.3rem;">Today's Thoughts</label>
+                <textarea id="diaryBody" class="form-control typewriter-input" rows="6" placeholder="Start typing your thoughts..."></textarea>
+            </div>
+
+            <div style="display: flex; gap: 0.75rem; flex-wrap: wrap; align-items: center;">
+                <button type="button" id="saveDiaryBtn" class="btn-sysn">Save Diary Entry</button>
+                <button type="button" id="cancelDiaryEditBtn" class="btn-sysn-outline" style="display: none;">Cancel Edit</button>
+                <small id="diaryStatusMsg" style="color: var(--sysn-blue); font-family: 'Fira Sans', sans-serif;"></small>
+            </div>
+        </section>
+
+        <h3 style="color: var(--sysn-dark); margin-bottom: 1rem;">Previous Entries</h3>
+        <div id="diaryEntriesList"></div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <ul>
+                <li style="font-weight: 500;">Address</li>
+                <li>Ahmednagar</li>
+                <li>call-9356310862</li>
+                <li>E-mail-shuraiksayyad@gmail.com</li>
+            </ul>
+            <h2 class="copy">&#169;All Rights Reserved By strong Youth,Strong Nation.</h2>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/diary.js"></script>
+</body>
+</html>

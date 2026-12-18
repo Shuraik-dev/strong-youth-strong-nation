@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./assets/slider 1.jpg" rel="icon">
+    <title>Build Together - Strong Youth, Strong Nation</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <link href="app.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="sysn-navbar">
+        <div class="sysn-nav-inner">
+            <a href="index.html" class="sysn-brand">Strong Youth<br>Strong Nation</a>
+            <button class="sysn-nav-toggle" id="navToggleBtn" aria-label="Toggle navigation">&#9776;</button>
+            <ul class="sysn-nav-links" id="navLinks">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="index.html#about-us">ABOUT US</a></li>
+                <li><a href="articles.html">ARTICLES</a></li>
+                <li><a href="doctors.html">DOCTORS</a></li>
+                <li><a href="mood.html">MOOD</a></li>
+                <li><a href="calm.html">CALM CORNER</a></li>
+                <li><a href="coloring.html">COLORING</a></li>
+                <li><a href="diary.html">DIARY</a></li>
+                <li><a href="community.html">COMMUNITY</a></li>
+                <li><a href="build-together.html" class="active">BUILD TOGETHER</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-banner">
+        <h1>Build <span>Together</span></h1>
+        <p>Share your project ideas, find collaborators, and discover open-source youth projects.</p>
+    </header>
+
+    <main class="page-container" style="max-width: 940px;">
+        <div class="info-notice">
+            <strong>Open Collaboration:</strong> Share what you want to build and what skills you are looking for.
+            <br><small>Note: Project listings and comments are stored in your browser's LocalStorage; live multi-user collaboration requires a backend database.</small>
+        </div>
+
+        <section class="sysn-card" style="margin-bottom: 1.75rem;">
+            <h2 style="font-size: 1.25rem; color: var(--sysn-dark); margin-bottom: 1rem;">Share a Project Idea or Open-Source Project</h2>
+            <div class="row g-2 mb-2">
+                <div class="col-md-6">
+                    <input type="text" id="projTitle" class="form-control" placeholder="Project Title">
+                </div>
+                <div class="col-md-6">
+                    <select id="projType" class="form-select">
+                        <option value="Project Idea">Project Idea</option>
+                        <option value="Open-Source Project">Open-Source Project</option>
+                        <option value="Seeking Collaborators">Seeking Collaborators</option>
+                    </select>
+                </div>
+            </div>
+            <div class="row g-2 mb-2">
+                <div class="col-md-6">
+                    <input type="text" id="projCreator" class="form-control" placeholder="Your Name">
+                </div>
+                <div class="col-md-6">
+                    <input type="text" id="projSkills" class="form-control" placeholder="Skills needed (e.g., HTML, Design, Python)">
+                </div>
+            </div>
+            <input type="url" id="projRepo" class="form-control mb-2" placeholder="Optional GitHub / Project Link (https://...)">
+            <textarea id="projDesc" class="form-control mb-3" rows="3" placeholder="Describe your idea, goal, and how others can contribute..."></textarea>
+            <button type="button" id="submitProjectBtn" class="btn-sysn">Post Project</button>
+        </section>
+
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1rem;">
+            <input type="search" id="projectSearch" class="form-control" style="max-width: 300px;" placeholder="Search projects or skills...">
+            <div style="display: flex; gap: 0.45rem; flex-wrap: wrap;">
+                <button class="category-pill build-filter-btn active" data-type="All">All</button>
+                <button class="category-pill build-filter-btn" data-type="Project Idea">Project Idea</button>
+                <button class="category-pill build-filter-btn" data-type="Open-Source Project">Open-Source</button>
+                <button class="category-pill build-filter-btn" data-type="Seeking Collaborators">Seeking Collaborators</button>
+            </div>
+        </div>
+
+        <div id="projectsList"></div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <ul>
+                <li style="font-weight: 500;">Address</li>
+                <li>Ahmednagar</li>
+                <li>call-9356310862</li>
+                <li>E-mail-shuraiksayyad@gmail.com</li>
+            </ul>
+            <h2 class="copy">&#169;All Rights Reserved By strong Youth,Strong Nation.</h2>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/build-together.js"></script>
+</body>
+</html>

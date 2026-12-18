@@ -1,0 +1,323 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Fira Sans', sans-serif;
+}
+
+.home{
+    height: 550px;
+    width: 100%;
+    background-color: #190e67; 
+}
+
+.nav_bar{
+    height: 60px;
+    width: 100%;
+    background-color: #150a62;
+    z-index: 10;
+}
+
+.logo{
+    color: white;
+    float: left;
+    font-size: 1rem;
+    margin-left: 2rem;
+    margin-top: 0.5rem;
+}
+
+.nav_content{
+    height: 50px;
+    width: 60%;
+    background-color: #150a62;
+    float: left;
+    margin-left: 470px;
+    margin-top: -40px;
+    z-index: 10;
+}
+
+.nav-content ul{
+    margin-left: 30px;
+    
+}
+
+.nav_content li{
+        text-decoration: none;
+        display: inline-block;
+        padding: 0 0.5rem 0 0;
+        margin: 1rem;
+        color: #fff;
+        font-weight: 400;
+        z-index: 10;
+}
+
+.nav_content ul:hover{
+   color: #0583c3;
+    cursor: pointer;
+}
+
+.nav_content li:hover{
+    color: #0583c3;
+}   
+
+
+/* slider */
+
+.slider{
+    margin: 7rem 0 0 1.77rem; 
+}
+
+.slider h3{
+     color:#fff;
+     line-height: 1.2;
+     font-size: 3.2rem;
+     margin-left: 2.5rem;
+}
+
+.slider p{
+    font-weight: 250;
+    float: left;
+    color:#fff;
+    margin-left: 2.5rem;
+    line-height: 1.5;
+}
+
+
+
+
+.slider_image img{
+    
+    margin:-340px 50px 20px 690px;
+    height: 400px;
+    width:-200px
+
+}
+
+/* articles */
+
+.article{
+    height: 500px;
+}
+
+.article h2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+.para{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.article span{
+    margin-left: 0.7rem;
+    color: #00bbf0;
+}
+
+.card_container{
+     display: flex;
+     flex-wrap: wrap;
+}
+
+.card1{
+    background-color: #f8f8f9;
+    width: 350px;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin-left: 6rem;
+    margin-top: 1rem;
+}
+
+.card_img{
+    width: 100px;
+    border-radius: 0.2rem;
+    align-items: center;
+    margin-left: 6rem;
+}
+
+.card_content{
+    font-size: 0.75rem;
+    opacity: 0.8;
+    font-weight:400;
+    margin-left: 1rem;
+}
+
+.card_title{
+    font-weight: 500;
+    margin-left: 2rem;
+    
+}
+
+.card1 a{
+    margin-left: 35%;
+    font-size: 0.85rem;
+    text-decoration: none;
+    color: #000;
+}
+
+.card1{
+    background-color: #f8f8f9;
+    width: 350px;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin-left: 2.5rem;
+    margin-top: 1rem;
+}
+
+/* about us */
+
+.about_us{
+    height: 300px;
+    width: 100%;
+    background-color: #150b63;
+    margin-top: 3rem;
+    border-radius: 40px 40px 0px 50px;
+}
+
+.about_us h3{
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 1rem;
+    
+}
+
+.about_us span{
+    color:#00bbf0;
+    margin-right: 0.7rem;
+
+}
+
+    .aim{
+      /* display: flex;
+      justify-content: center;
+      align-items: center; */
+      color: #fff;  
+}
+
+.aim p{
+    font-size: 1rem;
+    opacity: 1;
+    font-weight: 300;
+    margin-top: 1rem;
+    margin-left: 20rem;
+    line-height: 1.4;
+} 
+
+.slogan{
+    font-size: 1rem;
+    opacity: 1;
+    font-weight: 500;
+    
+    padding-top: 0.7rem;
+}
+
+/* our doctors */
+
+.our_services{
+    height: 700px;
+    background-color: #fff;
+    margin-top: 3rem;
+}
+
+.our_services h3{
+    color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 1rem;
+}
+
+.our_services p{
+    font-size: 1rem;
+    opacity: 1;
+    font-weight: 400;
+    margin-left: 25rem;
+}
+
+.footer li{
+    display: flex;
+    color: white;
+    list-style: none;
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+
+
+
+.cards{
+    display: flex;
+    flex-wrap:wrap ;
+}
+
+.card_services_container{
+    width: 12rem;
+    border-radius: 0.8rem;
+    margin-left: 40px;
+    background-color: #f8f8f9;
+
+    
+}
+
+.card_services_container h4{
+    margin-left: 4.3rem;
+    font-size: 0.9rem;
+}
+
+.card_img_service{
+    width: 100px;
+    border-radius: 0.6rem;
+    align-items: center;
+    margin-left: 2.3rem;
+    margin-top: 1rem;
+    
+}
+
+.card_services_container h2{
+    font-weight: 500;
+    font-size: 1rem;
+    margin-left: 0.1rem;
+    margin-top: 0.3rem;
+}
+
+.card_services_container a{
+    color:#150a62;
+    text-align: center;
+    margin-left: 3.3rem;
+    margin-top: 1px;
+    line-height: 0.2;
+    text-decoration: none;
+}
+
+.main_s{
+    font-size: 1rem;
+    margin-left: 2rem;
+}
+
+.see_more{
+    margin-left: 1rem;
+    margin-top: 6rem;
+    cursor: pointer;
+}
+
+
+.footer{
+    height: 150px;
+    line-height: 1.9;
+    background-color: #150a62;
+    margin-top: 20px;
+}
+
+.copy{
+    height: 80px;
+    color: black;
+    font-weight: 200;
+    font-size: 1.4rem;
+    margin-top: 0.3rem;
+}
+

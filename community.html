@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./assets/slider 1.jpg" rel="icon">
+    <title>Community - Strong Youth, Strong Nation</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <link href="app.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="sysn-navbar">
+        <div class="sysn-nav-inner">
+            <a href="index.html" class="sysn-brand">Strong Youth<br>Strong Nation</a>
+            <button class="sysn-nav-toggle" id="navToggleBtn" aria-label="Toggle navigation">&#9776;</button>
+            <ul class="sysn-nav-links" id="navLinks">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="index.html#about-us">ABOUT US</a></li>
+                <li><a href="articles.html">ARTICLES</a></li>
+                <li><a href="doctors.html">DOCTORS</a></li>
+                <li><a href="mood.html">MOOD</a></li>
+                <li><a href="calm.html">CALM CORNER</a></li>
+                <li><a href="coloring.html">COLORING</a></li>
+                <li><a href="diary.html">DIARY</a></li>
+                <li><a href="community.html" class="active">COMMUNITY</a></li>
+                <li><a href="build-together.html">BUILD TOGETHER</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-banner">
+        <h1>Youth <span>Community</span></h1>
+        <p>Ask questions, share personal experiences, and support each other with kindness and respect.</p>
+    </header>
+
+    <main class="page-container" style="max-width: 900px;">
+        <div class="info-notice">
+            <strong>Community Guidelines:</strong> Be respectful, supportive, and kind. Never share private medical or personal contact details publicly.
+            <br><small>Note: Posts and comments are saved in your browser's LocalStorage; shared live discussions across different users require a backend server.</small>
+        </div>
+
+        <section class="sysn-card" style="margin-bottom: 1.75rem;">
+            <h2 style="font-size: 1.25rem; color: var(--sysn-dark); margin-bottom: 1rem;">Share a Question or Experience</h2>
+            <div class="row g-2 mb-2">
+                <div class="col-md-6">
+                    <input type="text" id="postAuthor" class="form-control" placeholder="Your name (or leave blank for Anonymous)">
+                </div>
+                <div class="col-md-6">
+                    <select id="postTopic" class="form-select">
+                        <option value="Question">Question</option>
+                        <option value="Experience">Experience</option>
+                        <option value="Support & Advice">Support &amp; Advice</option>
+                    </select>
+                </div>
+            </div>
+            <input type="text" id="postTitle" class="form-control mb-2" placeholder="Title of your post...">
+            <textarea id="postBody" class="form-control mb-3" rows="3" placeholder="Write your question or experience..."></textarea>
+            <button type="button" id="publishPostBtn" class="btn-sysn">Publish Post</button>
+        </section>
+
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1rem;">
+            <h3 style="color: var(--sysn-dark); margin: 0;">Discussions</h3>
+            <div style="display: flex; gap: 0.45rem; flex-wrap: wrap;">
+                <button class="category-pill community-filter-btn active" data-topic="All">All</button>
+                <button class="category-pill community-filter-btn" data-topic="Question">Question</button>
+                <button class="category-pill community-filter-btn" data-topic="Experience">Experience</button>
+                <button class="category-pill community-filter-btn" data-topic="Support & Advice">Support &amp; Advice</button>
+            </div>
+        </div>
+
+        <div id="communityPostsList"></div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <ul>
+                <li style="font-weight: 500;">Address</li>
+                <li>Ahmednagar</li>
+                <li>call-9356310862</li>
+                <li>E-mail-shuraiksayyad@gmail.com</li>
+            </ul>
+            <h2 class="copy">&#169;All Rights Reserved By strong Youth,Strong Nation.</h2>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/community.js"></script>
+</body>
+</html>

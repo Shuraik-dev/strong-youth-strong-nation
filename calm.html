@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./assets/slider 1.jpg" rel="icon">
+    <title>Calm Corner - Strong Youth, Strong Nation</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <link href="app.css" rel="stylesheet">
+    <style>
+        /* Softer shades of existing blue, white, and cyan for a peaceful Calm Corner */
+        body.calm-theme {
+            background: linear-gradient(180deg, #f2f9fd 0%, #ffffff 55%, #eef7fc 100%);
+        }
+        .calm-banner {
+            background: linear-gradient(135deg, #273c8a 0%, #1d6fa5 60%, #4cb8db 100%);
+            color: #fff;
+            padding: 2.5rem 1.5rem;
+            text-align: center;
+        }
+        .calm-card {
+            background: rgba(255, 255, 255, 0.94);
+            border: 1px solid #d7ebf7;
+            border-radius: 16px;
+            padding: 1.6rem;
+            box-shadow: 0 6px 20px rgba(21, 90, 145, 0.06);
+        }
+        .breath-stage {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem 1rem;
+        }
+        .breath-circle {
+            width: 155px;
+            height: 155px;
+            border-radius: 50%;
+            background: radial-gradient(circle, #b9e9fa 0%, #7fd4f4 65%, #4cb8db 100%);
+            color: #123363;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            box-shadow: 0 0 0 14px rgba(127, 212, 244, 0.22);
+            transition: transform 3.5s ease-in-out;
+        }
+        .calm-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+        .break-item {
+            background: #f3fafe;
+            border: 1px solid #d8eef9;
+            border-radius: 10px;
+            padding: 0.9rem 1rem;
+            margin-bottom: 0.75rem;
+        }
+    </style>
+</head>
+<body class="calm-theme">
+    <nav class="sysn-navbar">
+        <div class="sysn-nav-inner">
+            <a href="index.html" class="sysn-brand">Strong Youth<br>Strong Nation</a>
+            <button class="sysn-nav-toggle" id="navToggleBtn" aria-label="Toggle navigation">&#9776;</button>
+            <ul class="sysn-nav-links" id="navLinks">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="index.html#about-us">ABOUT US</a></li>
+                <li><a href="articles.html">ARTICLES</a></li>
+                <li><a href="doctors.html">DOCTORS</a></li>
+                <li><a href="mood.html">MOOD</a></li>
+                <li><a href="calm.html" class="active">CALM CORNER</a></li>
+                <li><a href="coloring.html">COLORING</a></li>
+                <li><a href="diary.html">DIARY</a></li>
+                <li><a href="community.html">COMMUNITY</a></li>
+                <li><a href="build-together.html">BUILD TOGETHER</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="calm-banner">
+        <h1>Calm <span>Corner</span></h1>
+        <p style="max-width: 650px; margin: 0.5rem auto 0 auto; opacity: 0.95;">
+            Take a quiet pause. Breathe slowly, ground your thoughts, and give your mind a gentle reset.
+        </p>
+    </header>
+
+    <main class="page-container">
+        <div class="calm-grid">
+            <!-- Guided Breathing -->
+            <section class="calm-card">
+                <h2 style="font-size: 1.3rem; color: #1b4b7a; margin-bottom: 0.5rem;">Guided Breathing</h2>
+                <p style="font-size: 0.9rem; color: #4b6584;">Follow the circle as it expands and softens.</p>
+
+                <label for="breathMode" style="font-size: 0.85rem; color: #4b6584;">Breathing Rhythm:</label>
+                <select id="breathMode" class="form-select form-select-sm" style="max-width: 240px; margin-top: 0.25rem;">
+                    <option value="box">Box Breathing (4-4-4-4)</option>
+                    <option value="478">Relaxing Breath (4-7-8)</option>
+                </select>
+
+                <div class="breath-stage">
+                    <div class="breath-circle" id="breathCircle">
+                        <strong id="breathPhaseText" style="font-size: 1.05rem;">Ready</strong>
+                        <span id="breathCountText" style="font-size: 0.9rem;">Press Start</span>
+                    </div>
+                </div>
+
+                <div style="display: flex; gap: 0.6rem; justify-content: center;">
+                    <button id="breathStartBtn" class="btn-sysn" style="background-color: #1d6fa5;">Start Breathing</button>
+                    <button id="breathResetBtn" class="btn-sysn-outline" style="border-color: #1d6fa5; color: #1d6fa5;">Reset</button>
+                </div>
+            </section>
+
+            <!-- Meditation & Grounding -->
+            <section class="calm-card">
+                <h2 style="font-size: 1.3rem; color: #1b4b7a; margin-bottom: 0.5rem;">Meditation &amp; Grounding</h2>
+                <p style="font-size: 0.9rem; color: #4b6584;">Set a quiet timer and try the 5-4-3-2-1 grounding exercise.</p>
+
+                <div style="text-align: center; background: #f2f9fd; padding: 1rem; border-radius: 12px; margin-bottom: 1rem;">
+                    <div id="meditationTimerDisplay" style="font-size: 2.3rem; font-weight: 600; color: #1b4b7a;">02:00</div>
+                    <div style="display: flex; gap: 0.4rem; justify-content: center; margin: 0.6rem 0;">
+                        <button class="category-pill med-duration-btn active" data-seconds="120">2 min</button>
+                        <button class="category-pill med-duration-btn" data-seconds="300">5 min</button>
+                        <button class="category-pill med-duration-btn" data-seconds="600">10 min</button>
+                    </div>
+                    <div style="display: flex; gap: 0.5rem; justify-content: center; margin-top: 0.5rem;">
+                        <button id="medStartBtn" class="btn-sysn" style="background-color: #1d6fa5;">Start Timer</button>
+                        <button id="medResetBtn" class="btn-sysn-outline" style="border-color: #1d6fa5; color: #1d6fa5;">Reset</button>
+                    </div>
+                </div>
+
+                <div style="font-size: 0.9rem; color: #36506b; line-height: 1.55;">
+                    <strong>5-4-3-2-1 Grounding:</strong>
+                    <ul style="padding-left: 1.2rem; margin: 0.4rem 0 0 0;">
+                        <li>Notice <strong>5</strong> things you can see</li>
+                        <li>Feel <strong>4</strong> things you can touch</li>
+                        <li>Listen for <strong>3</strong> gentle sounds</li>
+                        <li>Notice <strong>2</strong> scents around you</li>
+                        <li>Take <strong>1</strong> slow, grateful breath</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Positive Journaling Prompts -->
+            <section class="calm-card">
+                <h2 style="font-size: 1.3rem; color: #1b4b7a; margin-bottom: 0.5rem;">Positive Journaling Prompt</h2>
+                <p id="calmPromptText" style="background: #f2f9fd; padding: 1rem; border-radius: 10px; color: #1b4b7a; font-style: italic; font-size: 1rem;"></p>
+
+                <textarea id="calmPromptReflection" class="form-control" rows="4" placeholder="Write a few calm thoughts here..."></textarea>
+                <div style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 0.85rem;">
+                    <button id="savePromptBtn" class="btn-sysn" style="background-color: #1d6fa5;">Save Reflection</button>
+                    <button id="nextPromptBtn" class="btn-sysn-outline" style="border-color: #1d6fa5; color: #1d6fa5;">Next Prompt</button>
+                </div>
+                <small id="promptSavedMsg" style="color: #1d6fa5; display: block; margin-top: 0.5rem;"></small>
+            </section>
+
+            <!-- Short Break Activities -->
+            <section class="calm-card">
+                <h2 style="font-size: 1.3rem; color: #1b4b7a; margin-bottom: 0.75rem;">Short Break Activities</h2>
+                <div class="break-item">
+                    <strong>20-20-20 Eye Rest</strong>
+                    <p style="margin: 0.2rem 0 0 0; font-size: 0.88rem; color: #4b6584;">Look at something 20 feet away for 20 seconds to relax your eyes.</p>
+                </div>
+                <div class="break-item">
+                    <strong>Shoulder &amp; Neck Release</strong>
+                    <p style="margin: 0.2rem 0 0 0; font-size: 0.88rem; color: #4b6584;">Roll your shoulders back 5 times and gently tilt your head side to side.</p>
+                </div>
+                <div class="break-item">
+                    <strong>Hydrate &amp; Step Away</strong>
+                    <p style="margin: 0.2rem 0 0 0; font-size: 0.88rem; color: #4b6584;">Drink a full glass of water and walk around your room for 2 minutes.</p>
+                </div>
+                <div class="break-item" style="margin-bottom: 0;">
+                    <strong>Creative Pause</strong>
+                    <p style="margin: 0.2rem 0 0 0; font-size: 0.88rem; color: #4b6584;">
+                        Try <a href="coloring.html" style="color: #1d6fa5;">Digital Coloring</a> or write in your <a href="diary.html" style="color: #1d6fa5;">Daily Diary</a>.
+                    </p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <ul>
+                <li style="font-weight: 500;">Address</li>
+                <li>Ahmednagar</li>
+                <li>call-9356310862</li>
+                <li>E-mail-shuraiksayyad@gmail.com</li>
+            </ul>
+            <h2 class="copy">&#169;All Rights Reserved By strong Youth,Strong Nation.</h2>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/calm.js"></script>
+</body>
+</html>
