@@ -1,4 +1,4 @@
-# Strong Youth, Strong Nation 🇮🇳
+# Strong Youth, Strong Nation
 
 ## About the Project
 
