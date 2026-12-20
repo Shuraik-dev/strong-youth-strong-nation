@@ -47,7 +47,7 @@ To create a platform that encourages young people to grow, support each other, e
 - Make community interactions functional.
 
 ## 🌐 Live Website
-[View Strong Youth, Strong Nation](YOUR_NETLIFY_URL)
+[View Strong Youth, Strong Nation](https://6b278c2964c5b1a8c276b6b4--strong-youth-strong-nation.netlify.app/)
 
 ---
 
