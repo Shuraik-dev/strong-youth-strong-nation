@@ -46,6 +46,9 @@ To create a platform that encourages young people to grow, support each other, e
 - Add secure user authentication and backend support.
 - Make community interactions functional.
 
+## 🌐 Live Website
+[View Strong Youth, Strong Nation](YOUR_NETLIFY_URL)
+
 ---
 
 **Strong Youth, Strong Nation — Strong Youth, Stronger India.**
